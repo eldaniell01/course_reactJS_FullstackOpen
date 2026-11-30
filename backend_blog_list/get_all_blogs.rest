@@ -1,0 +1,12 @@
+POST http://localhost:3001/api/blogs HTTP/1.1
+content-type: application/json
+
+{
+    "title": "hace un día",
+    "author": "eldaniell01",
+    "url": "eldaniell01@eldaniell01",
+    "likes": 2
+}
+
+###
+GET http://localhost:3001/api/blogs

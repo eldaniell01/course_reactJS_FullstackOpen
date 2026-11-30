@@ -1,6 +1,6 @@
 const mongoose = require('mongoose')
 
-mongoose.set('strictQuery', false)
+/*mongoose.set('strictQuery', false)
 
 const url = process.env.MONGODB_URI
 console
@@ -11,7 +11,8 @@ mongoose.connect(url, { family: 4 })
   })
   .catch(error => {
     console.log('error connecting to MongoDB:', error.message)
-  })
+  })*/
+
 const blogSchema = mongoose.Schema({
   title: String,
   author: String,

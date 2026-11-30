@@ -1,4 +1,9 @@
-require('dotenv').config()
+const app = require('./app')
+const config = require('./utils/config')
+const logger = require('./utils/logger')
+
+
+/*require('dotenv').config()
 const express = require('express')
 const mongoose = require('mongoose')
 const Blog = require('./models/blog')
@@ -6,13 +11,7 @@ var morgan = require('morgan')
 
 const app = express()
 
-const requestLogger = (request, response, next)=>{
-  console.log('Method:', request.method)
-  console.log('Path:', request.path)
-  console.log('Body:', request.body)
-  console.log('---')
-  next()
-}
+
 
 morgan.token('body', (request) => {
     return JSON.stringify(request.body)
@@ -62,9 +61,8 @@ const errorHandler = (error, request, response, next) => {
   next(error)
 }
 
-app.use(errorHandler)
+app.use(errorHandler)*/
 
-const PORT = process.env.PORT || 3001
-app.listen(PORT, () => {
-  console.log(`Server running on port ${PORT}`)
+app.listen(config.PORT, () => {
+  logger.info(`Server running on port ${config.PORT}`)
 })
