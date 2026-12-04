@@ -6,14 +6,14 @@ const app = require('./app')
 const config = require('./utils/config')
 const logger = require('./utils/logger')
 
-const http = require('http')
+/*const http = require('http')
 
 app.use(express.static('dist'))
 app.use(express.json())
 
 
 
-/*const password = process.argv[2]
+const password = process.argv[2]
 const url = `mongodb://eldaniell01:${password}@ac-vqfb2by-shard-00-00.0sh3cuj.mongodb.net:27017,ac-vqfb2by-shard-00-01.0sh3cuj.mongodb.net:27017,ac-vqfb2by-shard-00-02.0sh3cuj.mongodb.net:27017/notes?ssl=true&replicaSet=atlas-10pb4k-shard-0&authSource=admin`
 
 mongoose.set('strictQuery',false)
@@ -33,7 +33,7 @@ noteSchema.set('toJSON', {
   } 
 })
 
-const Note = mongoose.model('Note', noteSchema)*/
+const Note = mongoose.model('Note', noteSchema)
 
 let notes = [
   {
@@ -154,7 +154,6 @@ const app = http.createServer((req, res) => {
   res.end(JSON.stringify(notes))
 })*/
 
-const PORT = process.env.PORT || 3001
 app.listen(config.PORT, () => {
   logger.info(`Server running on port ${config.PORT}`)
 })
